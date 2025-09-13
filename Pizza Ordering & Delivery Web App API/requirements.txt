@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+motor
+fastapi-jwt-auth
+httpx
+google-auth
+requests
+email-validator
+bcrypt
+pydantic<2.0
+python-multipart
+redis
+apscheduler
+fastapi-mail<2.0
+python-dotenv
